@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-hero.svg" width="100%" alt="Agentic AI FDP Project project banner">
+<img src="./banner.svg" width="100%" alt="Agentic AI FDP Project project banner">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=F59E0B&center=true&vCenter=true&width=700&height=45&lines=Manufacturing+process+automation">
 
