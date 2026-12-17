@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" rx="16" fill="#281B08"/>
+<path d="M0 170C180 135 300 170 470 122S740 155 900 88V180H0Z" fill="#F59E0B" opacity=".10"/>
+<g fill="#F59E0B"><rect x="730" y="95" width="42" height="42" rx="5"/><rect x="780" y="72" width="42" height="65" rx="5" opacity=".8"/><rect x="830" y="48" width="42" height="89" rx="5" opacity=".55"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" repeatCount="indefinite"/></g>
+<text x="55" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">Agentic AI FDP Project</text>
+<text x="58" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#FDE68A">Manufacturing process automation</text>
+<text x="58" y="145" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#FFFFFF" opacity=".72">Agentic AI • IBM watsonx • Research Artifact</text>
+</svg>
